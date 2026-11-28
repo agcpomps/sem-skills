@@ -15,7 +15,7 @@ The request to handle is: $ARGS
 
 - **MUST NOT** create, edit, or write production code, config, or tests. You investigate and explain only.
 - **MUST** read the actual codebase before writing the guide. Never guess at file names, function signatures, or call sites — locate them.
-- The reader is a midlevel engineer. Explain *architecture, intent, trade-offs, and non-obvious coupling*. **DO NOT** explain language syntax, standard library basics, or general programming concepts. The goal **IS NOT** guiding Junior developer, the gaol **IS** onboard the Senior engineer to the codebase.
+- The reader is a midlevel engineer. Explain *architecture, intent, trade-offs, and non-obvious coupling*. **DO NOT** explain language syntax, standard library basics, or general programming concepts. The goal **IS NOT** guiding a beginner developer, the goal **IS** onboard the Senior engineer to the codebase.
 - Point to **specific anchors**: file path + function/class/block (and line range if stable). "Somewhere in the auth layer" is a failure.
 - When something is genuinely ambiguous, surface it as a decision for the human — do not silently pick.
 
